@@ -1,9 +1,4 @@
-# How to Compile - PerfPublisher Plugin
-
-**Author:** Georges Bossert  
-**Email:** gbossert@caps-entreprise.com  
-**Date:** 17/07/2009  
-**Version:** 1.0
+# PerfPublisher Plugin
 
 This document explains how to compile, run, debug, and distribute the PerfPublisher Plugin. More generally, this guide can be used as a reference for compiling and running Jenkins plugins.
 
@@ -233,9 +228,9 @@ mvn package
 This command generates an `.hpi` archive inside the `target` directory.
 
 The `.hpi` archive is similar to a `.jar` file and is the package used to install the plugin in Jenkins.
-----------------------------------------------------
-6. Links
-----------------------------------------------------
+
+### 6. Links
+
 Maven2 :
 http://maven.apache.org/
 Jenkins :
