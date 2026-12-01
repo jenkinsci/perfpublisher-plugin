@@ -5,7 +5,7 @@ This document explains how to compile, run, debug, and distribute the PerfPublis
 ### Table of Contents
 
 - [1. Tools Needed](#1-tools-needed)
-  - [JDK 6.0](#jdk-60)
+  - [JDK 25](#jdk-25)
   - [Maven](#maven)
   - [Installing Maven on Linux](#installing-maven-on-linux)
   - [Configuring Jenkins Repositories](#configuring-jenkins-repositories)
@@ -20,11 +20,10 @@ This document explains how to compile, run, debug, and distribute the PerfPublis
 
 To compile, run, and debug a Jenkins plugin, a few tools need to be installed.
 
-#### JDK 6.0
+#### JDK 25
 
 Java and its JDK are required since Jenkins plugins are primarily developed in Java.
-
-The minimum required version is JDK 6.0.
+The minimum required version is JDK 25.
 
 #### Maven
 
